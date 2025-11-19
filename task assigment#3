@@ -1,0 +1,90 @@
+"Testing Framework for Prompt Evaluation"
+
+1. Selected Task / Prompt Topic
+
+Task: Text Summarization
+Base Prompt:
+“Summarize the following text in a clear and concise way.”
+
+2. Multiple Prompt Versions
+
+Neeche main ne aik hi prompt ke alag-alag versions banaye hain by changing:
+
+Tone
+
+Instructions
+
+Style
+
+Temperature
+
+Model type
+
+3. Testing Method
+
+Har prompt version ko GPT-4 aur GPT-5 style models par test kiya gaya.
+Text input sab versions ke liye same rakha gaya taake comparison fair ho.
+
+4. Documentation Table (Testing Framework)
+📊 Prompt Testing Table
+Prompt Version	Goal	Model	Temperature	Output Quality	Notes
+v1.0 (Base Prompt)	Summarize text	GPT-4	0.7	Good	Neutral tone, but kabhi kabhi extra details reh jaati hain
+v1.1	Summarize in simple language	GPT-4	0.7	Better	“Simple language” guidance se summary zyada clear ho gai
+v1.2	Summarize in bullet points	GPT-4	0.6	Very Good	Structured bullets ne readability improve ki
+v1.3	Summarize with focus on key facts only	GPT-5	0.5	Excellent	GPT-5 ne irrelevant info remove kar di; very precise
+v1.4	Summarize in professional & formal tone	GPT-4	0.7	Good	Tone formal thi, lekin slightly longer summary generate hui
+v1.5	Creative + engaging summary	GPT-4	0.9	Average	High temperature ke wajah se kuch lines over-creative ho gayin
+v1.6	Ultra-concise summary (max 2 lines)	GPT-5	0.3	Excellent	Shortest aur most accurate summary; restrictive constraint helpful
+v1.7	Step-by-step reasoning before summary	GPT-4	0.7	Good	CoT reasoning detailed tha; summary accurate but slower response
+v1.8	Summary with emotional tone	GPT-4	0.9	Mixed	Emotional tone ki wajah se factual neutral summary mushkil ho gai
+5. Observations (Important Notes)
+Prompt changes ka effect:
+1. Tone change → Output style change
+
+Formal tone se output serious ho jata hai.
+
+Creative tone se summary less accurate hoti hai.
+
+2. Temperature change → Creativity vs. Accuracy
+
+Low temp (0.3–0.5):
+More accurate, concise, focused output
+
+High temp (0.8–1.0):
+More creative, unpredictable output
+
+3. Model change (GPT-4 → GPT-5)
+
+GPT-5 style summary zyada concise aur relevant hoti hai
+
+Irrelevant info kam hoti hai
+
+Complex instructions better follow karta hai
+
+4. Structure change (bullets, length limits)
+
+Bullets se clarity improve hoti hai
+
+Length constraints (e.g., max 2 lines) help keep summary focused
+
+5. Added instructions improve control
+
+“Simple language” → output clearer
+
+“Key facts only” → removes fluff
+
+“Step-by-step reasoning” → accurate but lengthy
+
+6. Conclusion
+
+Iss testing framework se ye samne aaya ke:
+
+Prompt phrasing ka direct effect output quality par hota hai
+
+Temperature creativity aur consistency ko control karta hai
+
+GPT-5 jese naye models complex instructions better follow karte hain
+
+Structured prompts (bullets, constraints) best performance dete hain
+
+Ye framework practically kis tarah prompt engineering ko improve karta hai, wo bhi clearly nazar aata hai.
